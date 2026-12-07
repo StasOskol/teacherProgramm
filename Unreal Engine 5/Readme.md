@@ -1022,11 +1022,15 @@ struct FHeroStats
 };
 ```
 
-## 🔹 ЭТАП 4: Подключение `FHeroStats` к `MyHero`
+## 🔹 ЭТАП 4: Подключение `HeroStats` к `MyHero`
 
 ### В `Hero/MyHero.h`
 
 ```cpp
+...
+#include "HeroStats.h" // Вставить эту строку перед #include "MyHero.generated.h"(Обязательно!) ->  подключение файла HeroStats
+...
+
 public:
     AMyHero();
 
